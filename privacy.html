@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Propcorn</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:      #0d0f14;
+      --surface: #13161e;
+      --border:  #1e2330;
+      --purple:  #7c6af7;
+      --yellow:  #fbbf24;
+      --pink:    #f87171;
+      --teal:    #4fd1c5;
+      --text:    #e8eaf0;
+      --muted:   #8892a4;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 0 32px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo-text {
+      font-family: 'Fredoka One', cursive;
+      font-size: 28px;
+      letter-spacing: 1.5px;
+    }
+    .logo-text .prop { color: var(--purple); }
+    .logo-text .corn { color: var(--yellow); }
+
+    /* Main content */
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 0 80px;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .meta {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 48px;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 40px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p {
+      color: #c5cad8;
+      margin-bottom: 16px;
+    }
+
+    ul {
+      list-style: none;
+      margin: 0 0 16px 0;
+      padding: 0;
+    }
+
+    ul li {
+      color: #c5cad8;
+      padding: 4px 0 4px 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--purple);
+    }
+
+    .highlight {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--purple);
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin: 24px 0;
+      color: #c5cad8;
+      font-size: 15px;
+    }
+
+    .highlight strong { color: var(--yellow); }
+
+    a {
+      color: var(--teal);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+
+    /* Footer */
+    footer {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 24px 0 48px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      padding: 2px 10px;
+      font-size: 11px;
+      color: var(--muted);
+      letter-spacing: 0.5px;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 26px; }
+      header { padding: 32px 0 24px; }
+      main { padding: 32px 0 60px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-text"><span class="prop">Prop</span><span class="corn">corn</span></div>
+  <span class="badge">Privacy Policy</span>
+</header>
+
+<main>
+
+  <h1>Privacy Policy</h1>
+  <p class="meta">Last updated: April 2026 &nbsp;·&nbsp; Effective immediately</p>
+
+  <div class="highlight">
+    <strong>Short version:</strong> Propcorn does not collect, transmit, or sell your data. Everything stays on your device. If you buy a Pro license, only your email address is used to deliver and verify your license — nothing else.
+  </div>
+
+  <h2>1. Who we are</h2>
+  <p>Propcorn is a Chrome browser extension that converts JSON to C# classes (and other programming languages in Pro). It is an independent software product. When we say "we," "us," or "Propcorn," we mean the developer of this extension.</p>
+
+  <h2>2. What data we collect</h2>
+
+  <p><strong>Free tier — no data collected.</strong> The free version of Propcorn collects absolutely nothing. Specifically:</p>
+  <ul>
+    <li>Your JSON input is processed entirely in your browser and is never transmitted anywhere.</li>
+    <li>Generated C# (or other language) output exists only in your browser's memory.</li>
+    <li>Your preferences (sidebar vs popup mode, window size) are stored using Chrome's local storage API on your device only.</li>
+    <li>Your generation history is stored locally on your device and is never sent to any server.</li>
+  </ul>
+
+  <p><strong>Pro license — minimal data.</strong> If you purchase a Propcorn Pro license:</p>
+  <ul>
+    <li>Your email address is collected by our payment processor (Stripe or Gumroad) to deliver your license key and process your payment.</li>
+    <li>We receive your email address and license key only — not your payment card details, which are handled entirely by the payment processor.</li>
+    <li>Your email may be used to send you your license key, receipt, and important product updates (such as breaking changes). It will not be used for marketing without your explicit consent.</li>
+  </ul>
+
+  <h2>3. What data we do NOT collect</h2>
+  <ul>
+    <li>We do not collect analytics or usage data of any kind.</li>
+    <li>We do not track which pages you visit or what JSON you convert.</li>
+    <li>We do not use cookies or any tracking technologies.</li>
+    <li>We do not collect crash reports or telemetry.</li>
+    <li>We do not share, sell, or rent any data to third parties.</li>
+    <li>We do not use advertising networks or ad targeting of any kind.</li>
+  </ul>
+
+  <h2>4. Local storage</h2>
+  <p>Propcorn uses <code>chrome.storage.local</code> to store the following data on your device:</p>
+  <ul>
+    <li><strong>Mode preference</strong> — whether you prefer sidebar or popup mode.</li>
+    <li><strong>Window size</strong> — the last size of the popup window.</li>
+    <li><strong>Generation history</strong> — your last 10 JSON → C# conversions, for convenience.</li>
+    <li><strong>Pro license key</strong> — if applicable, stored locally to verify your license without contacting a server on every use.</li>
+  </ul>
+  <p>All of this data lives only on your device. You can clear it at any time by removing and reinstalling the extension, or by clearing Chrome's extension storage.</p>
+
+  <h2>5. Third-party services</h2>
+  <p>The only third-party services involved are our payment processors for Pro licenses:</p>
+  <ul>
+    <li><strong>Stripe</strong> — <a href="https://stripe.com/privacy" target="_blank">stripe.com/privacy</a></li>
+    <li><strong>Gumroad</strong> — <a href="https://gumroad.com/privacy" target="_blank">gumroad.com/privacy</a></li>
+  </ul>
+  <p>These services handle payment processing and have their own privacy policies. Propcorn does not control or have access to your payment card information.</p>
+
+  <h2>6. Children's privacy</h2>
+  <p>Propcorn is a developer tool intended for adults and is not directed at children under 13. We do not knowingly collect any information from children.</p>
+
+  <h2>7. Changes to this policy</h2>
+  <p>If we make material changes to this privacy policy, we will update the "Last updated" date at the top of this page. Continued use of Propcorn after changes constitutes acceptance of the updated policy. We will not retroactively reduce your privacy rights.</p>
+
+  <h2>8. Contact</h2>
+  <p>If you have questions about this privacy policy or how Propcorn handles your data, please open an issue on our support page or contact us via the Chrome Web Store listing.</p>
+
+</main>
+
+<footer>
+  <span>© 2026 Propcorn. All rights reserved.</span>
+  <span class="logo-text" style="font-size:16px;"><span class="prop">Prop</span><span class="corn">corn</span></span>
+</footer>
+
+</body>
+</html>
